@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="open_hik"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:shortcutShortLabel="@string/shortcut_hik">
+        <intent
+            android:action="com.hikdoor.app.OPEN"
+            android:targetPackage="com.hikdoor.app"
+            android:targetClass="com.hikdoor.app.OpenDoorActivity">
+            <extra android:name="door" android:value="hik" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="open_hid"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:shortcutShortLabel="@string/shortcut_hid">
+        <intent
+            android:action="com.hikdoor.app.OPEN"
+            android:targetPackage="com.hikdoor.app"
+            android:targetClass="com.hikdoor.app.OpenDoorActivity">
+            <extra android:name="door" android:value="hid" />
+        </intent>
+    </shortcut>
+</shortcuts>
