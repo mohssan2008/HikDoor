@@ -12,6 +12,8 @@ jobs:
         working-directory: HikDoor
     steps:
       - uses: actions/checkout@v4
+      - name: Apply update zip
+        run: if [ -f HikDoor-app.zip ]; then unzip -o -q HikDoor-app.zip; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
